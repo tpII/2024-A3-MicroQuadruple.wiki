@@ -11,15 +11,21 @@
 
 ***
 
+
 ## Semana 2: Implementación del sensor de inclinación SW520D
 ## Fecha: 17/09/2024
 ### Descripción: Se integró el sensor de inclinación SW520D al robot y se verificó su funcionamiento. Se modificó el código para ajustar el centro de masa del robot en tiempo real basándose en los datos del sensor.
+
 Hardware probado:
-SW520D (sensor de inclinación)
 Microcontrolador ESP8266
-Problemas: Se detectaron dificultades al calibrar el sensor para obtener mediciones precisas, lo cual afectaba el control del centro de masa.
-Solución: Se ajustaron los parámetros de medición del sensor en el código y se realizaron pruebas hasta obtener lecturas estables.
+
+
 Próximos pasos: Integrar el sistema de control remoto mediante un punto de acceso Wi-Fi.
+
+
+***
+
+
 Semana 3: Desarrollo del control remoto
 Fecha: 24/09/2024
 Descripción: Se implementó un sistema de control remoto a través de un Access Point, permitiendo que el robot sea controlado mediante una interfaz web desde cualquier dispositivo móvil o PC.
@@ -30,6 +36,11 @@ Bibliotecas utilizadas:
 Adafruit_PWMServoDriver para el control de los servos.
 ESPAsyncWebServer y ESPAsyncTCP para la comunicación web.
 Próximos pasos: Realizar pruebas de estabilidad y corrección en tiempo real del robot durante su desplazamiento.
+
+
+***
+
+
 Semana 4: Pruebas y ajustes finales
 Fecha: 01/10/2024
 Descripción: Se realizaron pruebas exhaustivas del sistema completo, verificando la capacidad del robot para corregir su centro de masa durante el movimiento. Se solucionaron problemas de comunicación entre el robot y la interfaz web.
