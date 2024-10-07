@@ -4,18 +4,16 @@
 
 ***
 
-Semana 1: Revisión y análisis del proyecto previo
-Fecha: 10/09/2024
-Descripción: Se revisó el trabajo previo realizado por estudiantes anteriores, incluyendo el hardware ensamblado y el código implementado. Se identificaron problemas de estabilidad en el control del centro de masa del robot.
-Hardware probado:
-Microcontrolador ESP8266
-Controlador de servos PCA9685
-Servomotores SG90 x12
-Software: Se verificó el código de control básico de los servos y se comenzó a planificar la implementación de un sensor de inclinación para mejorar la estabilidad.
-Próximos pasos: Implementar el sensor SW520D y realizar las pruebas necesarias.
-Semana 2: Implementación del sensor de inclinación SW520D
-Fecha: 17/09/2024
-Descripción: Se integró el sensor de inclinación SW520D al robot y se verificó su funcionamiento. Se modificó el código para ajustar el centro de masa del robot en tiempo real basándose en los datos del sensor.
+## Semana 1: Revisión y análisis del proyecto previo
+## Fecha: 9/09/2024
+### Descripción: Se revisó el trabajo previo realizado por estudiantes anteriores, incluyendo el hardware ensamblado y el código implementado. Se identificaron problemas de estabilidad en el control del centro de masa del robot. Y se comenzó con la investigación de los componentes
+
+
+***
+
+## Semana 2: Implementación del sensor de inclinación SW520D
+## Fecha: 17/09/2024
+### Descripción: Se integró el sensor de inclinación SW520D al robot y se verificó su funcionamiento. Se modificó el código para ajustar el centro de masa del robot en tiempo real basándose en los datos del sensor.
 Hardware probado:
 SW520D (sensor de inclinación)
 Microcontrolador ESP8266
