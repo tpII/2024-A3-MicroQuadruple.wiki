@@ -6,47 +6,54 @@
 
 ## Semana 1: Entrega del plan de proyecto 
 ## Fecha: 2/09/2024
-### Descripción: Se entregó el plan de proyecto, donde se detallaron los objetivos, cronograma, componentes, y diseño preliminar del sistema. Se incluyó una propuesta inicial para la implementación del robot, especificando el uso de servomotores, un controlador PCA9685, y un sensor de inclinación SW520D para el control del centro de masa del robot.
+### Descripción: 
+Se entregó el plan de proyecto, donde se detallaron los objetivos, cronograma, componentes, y diseño preliminar del sistema. Se incluyó una propuesta inicial para la implementación del robot, especificando el uso de servomotores, un controlador PCA9685, y un sensor de inclinación SW520D para el control del centro de masa del robot.
 
 
 ***
 
 ## Semana 2: Revisión y análisis del proyecto previo
 ## Fecha: 9/09/2024
-### Descripción: Se revisó el trabajo previo realizado por estudiantes anteriores, incluyendo el hardware ensamblado y el código implementado. Se identificaron problemas de estabilidad en el control del centro de masa del robot. Y se comenzó con la investigación de los componentes
+### Descripción: 
+Se revisó el trabajo previo realizado por estudiantes anteriores, incluyendo el hardware ensamblado y el código implementado. Se identificaron problemas de estabilidad en el control del centro de masa del robot. Y se comenzó con la investigación de los componentes
 
 ***
 
 
-Semana 3: Pedido de materiales para el proyecto
-Fecha: 16/09/2024
-Descripción: Se realizó el pedido de materiales necesarios para continuar con el desarrollo del proyecto, incluyendo el sensor de inclinación SW520D, servomotores adicionales y componentes para la fuente de alimentación.
+## Semana 3: Pedido de materiales para el proyecto
+## Fecha: 16/09/2024
+### Descripción: 
+Se realizó el pedido de materiales necesarios para continuar con el desarrollo del proyecto, incluyendo el sensor de inclinación SW520D, servomotores adicionales y componentes para la fuente de alimentación.
 Se inició la planificación de las pruebas de los servomotores con el controlador PCA9685 para asegurar su correcta funcionalidad antes de la integración con el sistema de control remoto.
 
 
 ***
 
 
-Semana 4: Desarrollo del control remoto
-Fecha: 23/09/2024
-Descripción: Se implementó un sistema de control remoto mediante un Access Point, permitiendo que el robot sea controlado a través de una interfaz web desde cualquier dispositivo móvil o PC.
-Software desarrollado:
-Se creó el servidor web con ESPAsyncWebServer, que permite enviar comandos desde la interfaz web para controlar los servomotores.
-Se desarrolló un sistema de visualización en tiempo real del estado del centro de masa del robot a través de la web.
-Bibliotecas utilizadas:
-Adafruit_PWMServoDriver para el control del PCA9685.
-ESPAsyncWebServer y ESPAsyncTCP para la comunicación web.
+## Semana 4: Desarrollo del control remoto
+## Fecha: 23/09/2024
+### Descripción: 
+Se implementó un sistema de control remoto mediante un Access Point, permitiendo que el robot sea controlado a través de una interfaz web desde cualquier dispositivo móvil o PC.
+
+### Software desarrollado:
+* Se creó el servidor web con ESPAsyncWebServer, que permite enviar comandos desde la interfaz web para controlar los servomotores.
+
+### Bibliotecas utilizadas:
+* Adafruit_PWMServoDriver para el control del PCA9685.
+* ESPAsyncWebServer y ESPAsyncTCP para la comunicación web.
 
 ***
 
 
-Semana 5: Pruebas y ajustes finales
-Fecha: 30/9/2024
-Descripción: Se comenzó con el desarrollo del informe de avance.
+## Semana 5: Pruebas y ajustes finales
+## Fecha: 30/9/2024
+### Descripción: 
+Se comenzó con el desarrollo del informe de avance.
 
-Problemas: Uno de los servomotores presentó fallos y no respondía a los comandos enviados desde la interfaz web.
+### Problemas: 
+Uno de los servomotores presentó fallos y no respondía a los comandos enviados desde la interfaz web.
 
-Planificación de las próximas semanas:
-Conexión del sensor SW520D al PCA9685.
-Configuración de un botón en el servidor web para recibir datos del sensor SW520D.
-Pruebas de carga de los servos para asegurar que no se queden atascados.
+### Planificación de las próximas semanas:
+* Conexión del sensor SW520D al PCA9685.
+* Configuración de un botón en el servidor web para recibir datos del sensor SW520D.
+* Pruebas de carga de los servos para asegurar que no se queden atascados.
