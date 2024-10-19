@@ -70,3 +70,13 @@ El sensor solo devuelve una señal que indica que se detectó un desnivel, pero 
 
 ### Pendiente:
 * Pruebas de carga de los servos para asegurar que no se queden atascados.
+
+***
+
+## Semana 7: En proceso...
+## Fecha: 14/10/2024
+### Descripción:
+
+### Problemas:
+
+### Pendiente:
