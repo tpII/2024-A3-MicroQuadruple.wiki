@@ -80,3 +80,13 @@ El sensor solo devuelve una señal que indica que se detectó un desnivel, pero 
 ### Problemas:
 
 ### Pendiente:
+
+***
+
+## Semana 8: 
+## Fecha: 31/10/2024
+### Descripción:
+
+### Problemas:
+
+### Pendiente:
